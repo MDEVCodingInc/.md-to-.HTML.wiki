@@ -1,9 +1,9 @@
 Convert a Markdown file to HTML:
 
-python md_to_html.py example.md example.html
+`python md_to_html.py example.md example.html`
 Include a CSS stylesheet:
 
-python md_to_html.py example.md example.html --css style.css
+`python md_to_html.py example.md example.html --css style.css`
 
 #### Usage
 
